@@ -2,7 +2,7 @@
 
 ## GitHub work before new things are started
 
- - [ ] Delete unused **Pull Request**, **Projects** and **Issues**
+ - [x] Delete unused **Pull Request**, **Projects** and **Issues**
  - [ ] Update the **WIKI** to take down the understanding, performance, review and evaluation for this year
 
 ## *[HERO]* Double pitch motor
